@@ -1,11 +1,11 @@
-# rustcost-landing: main 에 push → 이미지 rustcost-landing 빌드 → vercel-sites-state 의 overlays/prod 태그 갱신
+# www-rustcost-com (https://www.rustcost.com): main 에 push → 이미지 www-rustcost-com 빌드 → rustcost-state 의 overlays/prod 태그 갱신
 branches: [main]
 steps:
   - name: image
     build:
       context: .
-      image: rustcost-landing
+      image: www-rustcost-com
     timeout: 30
 release:
-  repo: vercel-sites-state
+  repo: rustcost-state
   paths: [overlays/prod]
